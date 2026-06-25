@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing:border-box;
+          }
+         
+          .container{
+            display: flex;
+            width: 100vw;
+            height: 100vh;
+          
+          }
+          .dashboard{
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(2, 202, 86);
+            width: 250px;
+            height: 100%;
+            gap: 40px;
+            position: fixed;
+            text-align: center;
+          }
+          a{
+            text-decoration: none;
+            color:white;
+            margin-top: 30px;
+          }
+          .footer{
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            background-color:rgb(2, 202, 86);
+            width: 100%;
+            height: 50px;
+        }
+          
+          .main-content{
+           width: calc(100% - 0px);
+           padding: 0px;
+           margin: 2px;
+           background-color: blueviolet;
+           height: 100%;
+           overflow-y: scroll;
+           justify-content: center;
+           overflow-x: hidden;
+          }
+          @media (max-width: 700px) {
+                
+            
+            .footer{
+                display: flex;
+                align-items:center;
+                justify-content: space-around;
+              
+            }
+            .dashboard{
+                display: none;
+            }
+          }
+         
+  
+        
+          
+          #hello, #day{
+            color: white;
+            margin: 1%;
+            margin-left: 30%;
+          }
+          img[src="alarm(12).jpg"]{
+            margin-left: 80%;
+            color: white;
+            background-color: white;
+          }
+          #total{
+            color: white;
+            margin-left: 30%;
+          }
+          #balance{
+            color: rgb(196, 190, 190);
+            margin-left: 30%;
+            margin-top: 10px;
+            font-size: large;
+          }
+          #fund{
+            background-color: rgb(2, 202, 86);
+            border-color: rgb(2, 202, 86);
+            width: 60%;
+            margin: 40px;
+            height: 40px;
+            margin-left: 30%;
+          }
+          .continue{
+            background-color: white;
+            width: 60%;
+            height: 30%;
+            border-radius: 30px;
+            margin-left: 30%;
+            display: flex;
+            align-items:center;
+            justify-content: center;
+            flex-direction: column;
+            box-shadow: 10px 10px 10px 10px rgb(30, 31, 36, 0.7);
+          }
+          .stocks-commercial{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+          }
+          #stocks{
+            width: 40%;
+            background-color:blueviolet;
+            border-color:blueviolet;
+            margin-top: 10%;
+            color: white;
+          }
+          #Commercial{
+            width: 40%;
+            background-color:rgb(2, 202, 86);
+            border-color:rgb(2, 202, 86);
+            margin-top: 10%;
+            color: white;
+          }
+          .investor{
+            color : white;
+            margin-left: 34%;
+            width: 50%;
+            height: 30%;
+            background-color: rgb(2, 202, 86);
+            margin-top: 5%;
+            border-radius: 30px;
+            display: flex;
+            align-items:center;
+            justify-content: center;
+          }
+          #biggest, #company{
+            color: white;
+            margin-left: 30%;
+          }
+          .btn{
+            display: flex;
+            /* background-color: rgb(2, 202, 86); */
+            width: 100%;
+            align-items: center;
+            justify-content: space-around;
+           overflow-x: auto;
+           white-space: nowrap;  
+           scroll-behavior: smooth;
+           height: 20%;
+        }
+          
+          #gainers, #losers, #by, #percent, #most, #overall, #losers2, #percent2{
+           width: 200px;
+           height: 60px;
+           background-color: rgb(2, 202, 86);
+           border-color:rgb(2, 202, 86);
+           margin: 4%;
+           color: white;
+          }
+            .btn::-webkit-scrollbar{
+            display: none;
+        }
+        .equity{
+           width: 100%;
+           background-color: blueviolet;
+           height: 50%;
+           display: flex;
+           align-items:center;
+           justify-content: center;
+           margin-left: 10%;
+                 border: 100px;
+          border-color: white; 
+        }
+        .equity1{
+          width: 30%;
+          background-color: rgb(2, 202, 86); 
+          height: 80%;
+          border-radius: 20px; 
+          border: 10px solid white;
+          box-shadow: -10px -10px 8px 0px rgb(228, 218, 218, 0.4);
+          
+        }
+
+        .equity2{
+          width: 30%;
+          background-color: rgb(2, 202, 86); 
+          height: 80%;
+          border-radius: 20px; 
+          border: 10px solid white;
+          box-shadow: -10px -10px 8px 0px rgb(228, 218, 218, 0.4);
+          margin-left: 5%;
+        }
+        img[src="imgdownloader-79e58852.jpeg"]{
+          margin-left: 10%;
+          margin-top: 5%;
+        }
+        img[src="imgdownloader-964c87d3.jpeg"]{
+          margin-left: 10%;
+          margin-top: 5%;
+        }
+        .legendit{
+          color: white;
+          margin-left: 10%;
+          margin-top: 5%;
+        }
+        .naimeth{
+          color: white;
+          margin-left: 10%;
+          margin-top: 5%;
+        }
+        @media (max-width: 900px) {
+          #fund{
+            width: 60%;
+            margin-left: 37%;
+          }
+           
+          #hello, #day{
+            margin-left: 37%;
+          }
+          img[src="alarm(12).jpg"]{
+            margin-left: 80%;
+            
+          }
+          #total{
+            margin-left: 37%;
+          }
+          #balance{
+            margin-left: 37%;
+          }
+          .continue{
+            margin-left: 37%;
+          }
+          .investor{
+            margin-left: 37%;
+          }
+           .btn{
+            margin-left: 37%;
+           } 
+           .equity{
+            margin-left: 20%;
+           }
+           .equity1{
+             width: 20%;
+           }
+           .equity2{
+             width: 20%;
+           }
+           #biggest, #company{
+            margin-left: 37%;
+           } 
+        }
+        @media (max-width: 700px) {
+            #fund{
+            width: 60%;
+            margin-left: 15%;
+          }
+           
+          #hello, #day{
+            margin-left: 15%;
+          }
+          img[src="alarm(12).jpg"]{
+            margin-left: 80%;
+            
+          }
+          #total{
+            margin-left: 15%;
+          }
+          #balance{
+            margin-left: 15%;
+          }
+          .continue{
+            margin-left: 15%;
+          }
+          .investor{
+            margin-left: 15%;
+          }
+           .btn{
+            margin-left: 15%;
+           } 
+           .equity{
+            margin-left: 15%;
+           }
+           .equity1{
+             width: 40%;
+             margin-left: -30%;
+           }
+           .equity2{
+             width: 40%;
+             margin-left: 10%;
+           }
+           #biggest, #company{
+            margin-left: 15%;
+           } 
+        }
+        @media (max-width: 350px) {
+          h3{
+            font-size: small;
+          }
+          .continue{
+            height: 20%;
+          }
+          .investor{
+            height: 20%;
+          }
+           img[src="imgdownloader-79e58852.jpeg"]{
+          margin-left: 10%;
+          margin-top: 5%;
+           height: 30px;
+          width: 30px;
+        }
+        img[src="imgdownloader-964c87d3.jpeg"]{
+          margin-left: 10%;
+          margin-top: 5%;
+          height: 30px;
+          width: 30px;
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard">
+            <a href="" id="home">HOME</a>
+            <a href="" id="Portfolio">PORTFOLIO</a>
+            <a href="" id="about">ABOUT</a>
+            <a href="" id="more">MORE</a>
+            <a href="afrin.html" id="more">LOG OUT</a>
+        </div>
+
+        <div class="main-content">
+          <h2 id="hello">Hello Emmanuel</h2>
+          <h3 id="day">Have a Wonderful Day</h3>
+          <img src="alarm(12).jpg" height="50px" width="50px">
+          <h4 id="total">Total Portfolio Value</h4><br>
+          <hr>
+          <h4 id="balance">Wallet Balance</h4>
+          <button id="fund">Fund Wallet</button>
+
+          <div class="continue">
+            <h3>Continue your investment journey</h3>
+            <h3> Keep track of your favourite companies, Start with these <br>popular stocks or create a list of your owns</h3>
+            <div class="stocks-commercial">
+               <button id="stocks">Stocks<br>188 Companies</button>
+               <button id="Commercial">Commercial Papers<br>0 offers(s)</button>
+            </div>
+          </div>
+          <div class="investor">
+             <h3>INVESTOR EDUCATION<br>Learn about stocks, treasury<br>bills and more with our videos,<br>and answers
+            to frequently<br>asked questions</h3>
+          </div>
+          <h2 id="biggest">Todays Biggest Movers</h2>
+          <h3 id="company">These companies gained or lost the most today.</h3>
+          <div class="btn">
+            <button id="gainers">Gainers by percentage</button>
+            <button id="by">Gainers by value</button>
+            <button id="losers">Losers by value</button>
+            <button id="percent">Losers by percent</button>
+            <button id="losers2">Losers by value</button>
+            <button id="percent2">Losers by percent</button>
+            <button id="most">Most active</button>
+            <button id="overall">Overall gainers</button>
+          </div>
+          <div class="equity">
+           <div class="equity1">
+            <img src="imgdownloader-79e58852.jpeg" height="100px" width="100px">
+            <div class="legendit">
+            <h3>LEGENDIT</h3>
+            <h4>EQUITY</h4>
+            <h3>$60.2 <br> 9.09</h3>
+            </div>
+           </div>
+           <div class="equity2">
+           <img src="imgdownloader-964c87d3.jpeg" height="100px" width="100px">
+           <div class="naimeth">
+            <h3>NEIMETH</h3>
+            <h4>EQUITY</h4>
+            <h3>$39.8 <br> 39.8
+            </div>
+           </div>
+          </div>
+    </div>
+     </div>
+        <div class="footer">
+     <a href="" id="home">HOME</a>
+     <a href="" id="Portfolio">PORTFOLIO</a>
+     <a href="" id="about">ABOUT</a>
+     <a href="" id="more">MORE</a>
+     <a href="afrin.html" id="more">LOG OUT</a>
+    </div>
+  <script>
+  </script>  
+</body>
+</html>

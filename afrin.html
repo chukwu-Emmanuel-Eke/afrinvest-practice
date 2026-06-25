@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+             margin: 0%;
+            padding: 0%; 
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100vw;
+            height: 100vh;
+            
+        }
+        .image{
+          margin: 2%;
+          position: relative;
+        }
+        .container{
+          width: 60%; 
+          height: 100%;
+          background-color: rgb(135, 86, 180);;
+        
+         
+        } 
+        label{
+            margin: 2%;
+            display: block;
+            margin-left: 3%;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+        }
+         #discover, #freedom{
+            margin: 2%;
+            font-family: Arial, Helvetica, sans-serif;
+         }
+         input{
+            padding: 1%;
+            width: 80%;
+            border-radius: 10px;
+            margin: 2%;
+            font-family: Arial, Helvetica, sans-serif;
+         }
+         #forgot{
+            color: orangered;
+            margin-left: 3%;
+         }
+         button{
+            background-color: rgb(2, 202, 86);
+            color: white;
+            width: 80%;
+            text-decoration: none;
+            margin-left: 2%;
+            height: 50px;
+            border-radius: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+            border-color: rgb(2, 202, 86);
+         }
+         #dont{
+           margin-left: 20%; 
+           font-family: Arial, Helvetica, sans-serif;
+           color: black;
+         }
+         a{
+            text-decoration: none;
+             color: orangered;
+         }
+         #afrinvestor1{
+            margin-left: 14%;
+         }
+         #afrinvestor2{
+            margin-left: 25%;
+            margin-top: -2%;
+         }
+         a[href="afrin-login.html"]{
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+         }
+       @media (max-width: 750px) {
+         #dont, #afrinvestor1, #afrinvestor2{
+            margin-left: 10%;
+         }
+       }
+       @media (max-width: 1000px) {
+           .container{
+            width: 150%;
+           }   
+       }
+   
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="image">
+        <img src="imgdownloader-99b286a5.png" height="70px" width="130px">
+     </div>
+      <form action="">
+            <h2 id="discover">Discover Financial</h2>
+            <h2 id="freedom">Freedom!</h2>
+            <label>Email</label>
+            <input type="text" placeholder="example@gmail.com" required>
+            <label>Password</label>
+            <input type="text" placeholder="Enter Password" required>   
+            <h5 id="forgot">Forgot Password?</h5>
+            <div class="sign-in">
+               <button id="button"><a href="afrin2-login.html">sign-in</a></button>
+            </div>
+            <div class="">
+                <h4 id="dont">Don't have an account yet? <a href="">Sign up</a></h4>
+            </div>
+            <div class="">
+                <h5 id="afrinvestor1">Afrinvestor is registered with the securities and Exchange </h5>
+                <h5 id="afrinvestor2">Commission, Nigeria</h5>
+            </div>
+      </form>
+  </div>
+  <script>
+      let button = document.querySelector('#button');
+      button.addEventListener('click', function(){
+         document.container.style.backgroundColor='red'
+      })
+  </script>
+</body>
+</html>
